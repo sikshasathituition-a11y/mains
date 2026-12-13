@@ -1,0 +1,2330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shikshya Shathi Tuition Service | Both Online & Home Tuition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #071329;
+      --navy-900: #0b1d3a;
+      --navy-800: #132b52;
+      --navy-700: #1d3f73;
+      --gold-500: #f4b942;
+      --gold-600: #e09f1f;
+      --gold-100: #fef3c7;
+      --cyan-500: #00b4d8;
+      --cyan-100: #e0f7fa;
+      --mint-100: #d1fae5;
+      --mint-700: #047857;
+      --wa-green: #25d366;
+      --wa-dark: #128c7e;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-600: #475569;
+      --slate-800: #1e293b;
+      --white: #ffffff;
+
+      /* Theme-adaptive tokens (Light Mode Default) */
+      --bg-body: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --heading-color: #0b1d3a;
+      --card-bg: #ffffff;
+      --card-border: #e2e8f0;
+      --nav-bg: rgba(255, 255, 255, 0.96);
+      --nav-link: #0b1d3a;
+      --services-bg: linear-gradient(180deg, #fef9ec 0%, #fffdf7 100%);
+      --services-border: #fde68a;
+      --bubble-1-bg: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+      --bubble-2-bg: linear-gradient(135deg, #fffbeb 0%, #ffffff 100%);
+      --contact-card-bg: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%);
+      --contact-card-border: #bfdbfe;
+      --input-bg: #ffffff;
+      --input-text: #1e293b;
+      --chip-bg: #f1f5f9;
+      --fee-row-hover: #fefce8;
+      --fee-table-bg: #ffffff;
+      --fee-table-text: #0b1d3a;
+      --class-num-bg: #f1f5f9;
+
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 4px 14px rgba(7, 19, 41, 0.08);
+      --shadow-lg: 0 18px 40px rgba(7, 19, 41, 0.16);
+    }
+
+    /* ---------- DARK THEME VARIABLES ---------- */
+    body.dark-theme {
+      --bg-body: #050d1a;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --heading-color: #f8fafc;
+      --card-bg: #0f1c33;
+      --card-border: #1e3357;
+      --nav-bg: rgba(11, 22, 43, 0.96);
+      --nav-link: #e2e8f0;
+      --services-bg: linear-gradient(180deg, #081224 0%, #0b172c 100%);
+      --services-border: #1e3357;
+      --bubble-1-bg: linear-gradient(135deg, #0d223d 0%, #0f1c33 100%);
+      --bubble-2-bg: linear-gradient(135deg, #211c0f 0%, #0f1c33 100%);
+      --contact-card-bg: linear-gradient(135deg, #0b2421 0%, #0f1f3d 100%);
+      --contact-card-border: #1e3a5f;
+      --input-bg: #081224;
+      --input-text: #f8fafc;
+      --chip-bg: #162642;
+      --fee-row-hover: #172b4d;
+      --fee-table-bg: #0f1c33;
+      --fee-table-text: #e2e8f0;
+      --class-num-bg: #1b2e52;
+      --slate-50: #081224;
+      --slate-100: #162642;
+      --slate-200: #1e3357;
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* ---------- HEADER & NAVBAR ---------- */
+    .top-header {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: var(--white);
+      border-bottom: 3px solid var(--gold-500);
+    }
+
+    .brand-bar {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-identity {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .logo-wrap {
+      width: 82px;
+      height: 82px;
+      background: var(--white);
+      border-radius: 18px;
+      padding: 6px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--gold-500);
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .brand-text h1 {
+      font-size: clamp(1.25rem, 2.5vw, 1.95rem);
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--gold-500);
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .brand-text .subtitle {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge-pill {
+      background: rgba(244, 185, 66, 0.18);
+      border: 1px solid rgba(244, 185, 66, 0.5);
+      color: var(--gold-500);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+
+    .btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: var(--navy-950);
+      box-shadow: 0 6px 18px rgba(244, 185, 66, 0.35);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(244, 185, 66, 0.45);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: var(--gold-500);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, var(--wa-green), var(--wa-dark));
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.32);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.45);
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: var(--nav-bg);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid var(--card-border);
+      transition: background-color 0.3s ease;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--nav-link);
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 8px 13px;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--gold-500);
+      color: var(--navy-950);
+    }
+
+    .nav-right-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .theme-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--navy-900);
+      color: var(--gold-500);
+      border: 1.5px solid var(--gold-500);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.25s ease;
+    }
+
+    .theme-toggle-btn:hover {
+      background: var(--gold-500);
+      color: var(--navy-950);
+      transform: translateY(-1px);
+    }
+
+    body.dark-theme .theme-toggle-btn {
+      background: var(--gold-500);
+      color: var(--navy-950);
+    }
+
+    body.dark-theme .theme-toggle-btn:hover {
+      background: var(--white);
+      border-color: var(--white);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: var(--navy-900);
+      color: var(--white);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .nav-quick-tag {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      background: var(--gold-100);
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-500);
+    }
+
+    /* ---------- HERO SECTION ---------- */
+    .hero {
+      background: radial-gradient(circle at top right, #1e40af 0%, var(--navy-900) 48%, var(--navy-950) 100%);
+      color: var(--white);
+      padding: 64px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(244, 185, 66, 0.16), transparent 70%);
+      top: -120px;
+      right: -80px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(0, 180, 216, 0.16);
+      border: 1px solid rgba(0, 180, 216, 0.5);
+      color: #7dd3fc;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+      line-height: 1.2;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .hero h2 span {
+      color: var(--gold-500);
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      margin-bottom: 26px;
+      max-width: 600px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-stats-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-stats-card h3 {
+      color: var(--gold-500);
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stat-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .stat-item {
+      background: rgba(7, 19, 41, 0.55);
+      padding: 14px 16px;
+      border-radius: 12px;
+      border-left: 4px solid var(--gold-500);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stat-item strong {
+      color: var(--white);
+      font-size: 0.96rem;
+    }
+
+    .stat-item span {
+      color: #93c5fd;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* ---------- COMMON SECTION ---------- */
+    .section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-kicker {
+      color: var(--gold-600);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      font-weight: 800;
+      color: var(--heading-color);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 0.98rem;
+    }
+
+    /* ---------- 3 SERVICE CARDS ---------- */
+    .services-wrapper {
+      background: var(--services-bg);
+      border-top: 1px solid var(--services-border);
+      border-bottom: 1px solid var(--services-border);
+    }
+
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--card-border);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold-500);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--gold-100);
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      color: var(--heading-color);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .service-points {
+      list-style: none;
+      margin-bottom: 20px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .service-points li {
+      font-size: 0.88rem;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-points li::before {
+      content: "✓";
+      color: var(--mint-700);
+      font-weight: 800;
+    }
+
+    body.dark-theme .service-points li::before {
+      color: #34d399;
+    }
+
+    .card-link {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy-800);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+    }
+
+    body.dark-theme .card-link {
+      color: var(--gold-500);
+    }
+
+    .card-link:hover {
+      color: var(--gold-600);
+    }
+
+    /* ---------- 2 SPEECH BUBBLES ---------- */
+    .bubbles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      margin-top: 10px;
+    }
+
+    .speech-bubble {
+      position: relative;
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      border: 2px solid var(--card-border);
+      margin-bottom: 18px;
+    }
+
+    .speech-bubble.teacher-1 {
+      border-color: #38bdf8;
+      background: var(--bubble-1-bg);
+    }
+
+    .speech-bubble.teacher-2 {
+      border-color: var(--gold-500);
+      background: var(--bubble-2-bg);
+    }
+
+    .speech-bubble::after {
+      content: "";
+      position: absolute;
+      bottom: -20px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+    }
+
+    .speech-bubble.teacher-1::after {
+      left: 36px;
+      border-width: 20px 22px 0 0;
+      border-color: #38bdf8 transparent transparent transparent;
+    }
+
+    .speech-bubble.teacher-2::after {
+      right: 36px;
+      border-width: 20px 0 0 22px;
+      border-color: var(--gold-500) transparent transparent transparent;
+    }
+
+    .teacher-badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .teacher-1 .teacher-badge {
+      background: #bae6fd;
+      color: #0c4a6e;
+    }
+
+    .teacher-2 .teacher-badge {
+      background: #fde68a;
+      color: #78350f;
+    }
+
+    .speech-bubble h3 {
+      font-size: 1.2rem;
+      color: var(--heading-color);
+      margin-bottom: 8px;
+    }
+
+    .speech-bubble p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* ---------- DAILY CLASS ROUTINE SECTION ---------- */
+    .routine-bg {
+      background: linear-gradient(135deg, var(--navy-950) 0%, #0f2957 100%);
+      color: var(--white);
+      padding: 70px 20px;
+    }
+
+    .routine-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .routine-bg .section-title {
+      color: var(--white);
+    }
+
+    .routine-bg .section-subtitle {
+      color: #cbd5e1;
+    }
+
+    .routine-controls {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--gold-500);
+      color: var(--gold-500);
+    }
+
+    .filter-btn.active {
+      background: var(--gold-500);
+      color: var(--navy-950);
+      border-color: var(--gold-500);
+      box-shadow: 0 4px 16px rgba(244, 185, 66, 0.4);
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .routine-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+      text-align: center;
+    }
+
+    .routine-table th {
+      background: #0a1936;
+      color: var(--white);
+      padding: 15px 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .routine-table td {
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      vertical-align: middle;
+    }
+
+    .time-cell {
+      background: #0d2248;
+      color: var(--gold-500);
+      font-weight: 700;
+      font-size: 0.92rem;
+      white-space: nowrap;
+      padding: 14px 12px !important;
+    }
+
+    .slot-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .slot-pill {
+      padding: 6px 8px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all 0.25s ease;
+    }
+
+    .slot-maths {
+      background: #38bdf8;
+      color: #082f49;
+    }
+
+    .slot-science {
+      background: #22d3ee;
+      color: #083344;
+    }
+
+    .slot-social {
+      background: #86efac;
+      color: #052e16;
+    }
+
+    .slot-english {
+      background: #fdba74;
+      color: #431407;
+    }
+
+    .slot-pill.dimmed {
+      opacity: 0.16;
+      filter: grayscale(80%);
+      transform: scale(0.95);
+    }
+
+    .slot-pill.highlighted {
+      box-shadow: 0 0 0 2px var(--white), 0 6px 14px rgba(0, 0, 0, 0.35);
+      transform: scale(1.03);
+    }
+
+    .routine-legend {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .legend-pill {
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend-t1 {
+      background: #67e8f9;
+      color: #083344;
+    }
+
+    .legend-t2 {
+      background: #fed7aa;
+      color: #431407;
+    }
+
+    /* ---------- FEE STRUCTURE SECTION ---------- */
+    .fee-card-box {
+      background: linear-gradient(145deg, #0b1e3b 0%, #102a52 100%);
+      border-radius: 26px;
+      padding: 40px 28px;
+      color: var(--white);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .fee-top-heading {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .fee-top-heading .pack-tag {
+      color: var(--gold-500);
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    .fee-top-heading h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      margin: 4px 0;
+    }
+
+    .fee-top-heading p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    .fee-table-wrap {
+      overflow-x: auto;
+      border-radius: 18px;
+      background: var(--fee-table-bg);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .fee-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 650px;
+      color: var(--fee-table-text);
+      text-align: center;
+    }
+
+    .fee-table thead th {
+      background: var(--gold-500);
+      color: var(--navy-950);
+      padding: 16px 14px;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .fee-table thead th span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      opacity: 0.85;
+    }
+
+    .fee-table tbody td {
+      padding: 18px 14px;
+      border-bottom: 1px solid var(--card-border);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .fee-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .fee-table tbody tr:hover {
+      background: var(--fee-row-hover);
+    }
+
+    .class-num {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--heading-color);
+      background: var(--class-num-bg);
+      width: 46px;
+      height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+    }
+
+    .opt-split {
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .opt-split strong {
+      color: var(--heading-color);
+    }
+
+    body.dark-theme .opt-split strong {
+      color: var(--gold-500);
+    }
+
+    .fee-notes {
+      margin-top: 24px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 20px 24px;
+    }
+
+    .fee-notes h4 {
+      color: var(--gold-500);
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .fee-notes ul {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      color: #e2e8f0;
+      font-size: 0.94rem;
+    }
+
+    .fee-notes ul li::before {
+      content: "• ";
+      color: var(--gold-500);
+      font-weight: 800;
+    }
+
+    /* ---------- ABOUT, CONTACT INFO & ENROLLMENT FORM ---------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: start;
+    }
+
+    .about-box,
+    .enroll-box {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--card-border);
+      transition: background-color 0.3s ease;
+    }
+
+    .about-box h3,
+    .enroll-box h3 {
+      font-size: 1.4rem;
+      color: var(--heading-color);
+      margin-bottom: 12px;
+    }
+
+    .about-box p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+
+    .feature-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      margin-bottom: 22px;
+    }
+
+    .feature-chips span {
+      background: var(--chip-bg);
+      color: var(--heading-color);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--card-border);
+    }
+
+    .contact-info-card {
+      background: var(--contact-card-bg);
+      border: 1.5px solid var(--contact-card-border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 10px;
+    }
+
+    .contact-info-card h4 {
+      color: var(--heading-color);
+      font-size: 1.08rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--heading-color);
+      text-decoration: none;
+      margin-bottom: 14px;
+    }
+
+    .contact-phone-link:hover {
+      color: var(--gold-600);
+    }
+
+    .contact-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .home-tuition-btn {
+      color: var(--navy-900);
+      border-color: var(--navy-700);
+    }
+
+    body.dark-theme .home-tuition-btn {
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--heading-color);
+      margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--card-border);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s;
+      background: var(--input-bg);
+      color: var(--input-text);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--gold-500);
+    }
+
+    .payment-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .payment-option {
+      position: relative;
+    }
+
+    .payment-option input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .payment-option label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--card-border);
+      background: var(--input-bg);
+      color: var(--heading-color);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin-bottom: 0;
+      text-align: center;
+    }
+
+    .payment-option input:checked + label {
+      border-color: var(--gold-600);
+      background: var(--gold-100);
+      color: var(--navy-950);
+      box-shadow: 0 4px 12px rgba(244, 185, 66, 0.25);
+    }
+
+    .fee-preview-banner {
+      background: var(--gold-100);
+      border: 1px solid var(--gold-500);
+      color: var(--navy-950);
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .form-success {
+      display: none;
+      margin-top: 14px;
+      background: var(--mint-100);
+      color: var(--mint-700);
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid #6ee7b7;
+    }
+
+    .form-error {
+      display: none;
+      margin-top: 14px;
+      background: #fee2e2;
+      color: #b91c1c;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid #fca5a5;
+    }
+
+    /* ---------- FLOATING WHATSAPP BUTTON ---------- */
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 1500;
+      background: linear-gradient(135deg, var(--wa-green), var(--wa-dark));
+      color: var(--white);
+      text-decoration: none;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 10px 26px rgba(18, 140, 126, 0.42);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.25s ease;
+    }
+
+    .floating-wa:hover {
+      transform: translateY(-3px) scale(1.03);
+    }
+
+    /* ---------- MODALS (LIBRARY & OFFER POP-UP) ---------- */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 19, 41, 0.76);
+      backdrop-filter: blur(5px);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--card-bg);
+      color: var(--text-main);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      max-width: 560px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      animation: popIn 0.25s ease;
+    }
+
+    .promo-modal-card {
+      background: linear-gradient(145deg, var(--navy-950) 0%, #102a52 100%);
+      color: var(--white);
+      border: 2px solid var(--gold-500);
+      text-align: center;
+      padding: 34px 28px;
+    }
+
+    .promo-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: var(--navy-950);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 6px 16px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+
+    .promo-discount-box {
+      background: rgba(244, 185, 66, 0.14);
+      border: 1.5px dashed var(--gold-500);
+      border-radius: 16px;
+      padding: 16px;
+      margin: 18px 0;
+    }
+
+    .promo-discount-box strong {
+      display: block;
+      font-size: 1.45rem;
+      color: var(--gold-500);
+      line-height: 1.3;
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.92); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--slate-100);
+      color: var(--heading-color);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .promo-modal-card .modal-close {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+    }
+
+    .library-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .library-item {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--slate-50);
+      border: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: var(--navy-950);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 32px 20px;
+      border-top: 3px solid var(--gold-500);
+    }
+
+    footer strong {
+      color: var(--gold-500);
+    }
+
+    .footer-contact {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.92rem;
+    }
+
+    .footer-contact a {
+      color: var(--gold-500);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .cards-3,
+      .bubbles-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-quick-tag {
+        display: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .mobile-toggle {
+        display: inline-block;
+      }
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 12px;
+        align-items: flex-start;
+        order: 3;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .nav-container {
+        flex-wrap: wrap;
+      }
+      .form-row,
+      .payment-pills {
+        grid-template-columns: 1fr;
+      }
+      .header-cta {
+        width: 100%;
+      }
+      .header-cta .btn {
+        flex: 1;
+      }
+      .floating-wa {
+        right: 14px;
+        bottom: 14px;
+        padding: 11px 16px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BRAND HEADER -->
+  <header class="top-header" id="home">
+    <div class="brand-bar">
+      <div class="brand-identity">
+        <div class="logo-wrap">
+          <img
+            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizpQoT6kqBzpylWZrjpl2Zys8H_DQcD-zCVk6j4_yQ8VuXc-OutUu9dz-WIc7A2Mhn_6GTnbAFbOl0gsQ2JXA-taVQVMHp9OcFRZm3E4zekxxa-5VClLalqplkq559A-Qh62DXM4rPWllIGKVLpO44knHVhn192iTZ10s8_HpyvSyrTDY2rBumTMx1zQly/w1684-h1069-p-k-no-nu/ss.jpeg"
+            alt="Shikshya Shathi Tuition Service Logo"
+          />
+        </div>
+        <div class="brand-text">
+          <h1>SHIKSHYA SHATHI TUITION SERVICE</h1>
+          <div class="subtitle">
+            Both Online and Home Tuition
+            <span class="badge-pill">Knowledge, Progress, Bright Future</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-cta">
+        <a href="tel:9768006667" class="btn btn-outline">📞 9768006667</a>
+        <a
+          href="https://wa.me/9779768006667"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp"
+        >
+          💬 WhatsApp
+        </a>
+        <a href="#enroll" class="btn btn-gold">2 Day Free Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰ Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">HOME</a></li>
+        <li>
+          <a
+            href="https://sikshashathi-lgtm.github.io/Final/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            HOME TUITION
+          </a>
+        </li>
+        <li><a href="#online-tuition">ONLINE TUITION</a></li>
+        <li><a href="#library" onclick="openLibraryModal(event)">LIBRARY</a></li>
+        <li><a href="#fees">FEE STRUCTURE</a></li>
+        <li><a href="#about">CONTACT &amp; ABOUT</a></li>
+      </ul>
+      <div class="nav-right-controls">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Dark Theme">
+          🌙 Dark Theme
+        </button>
+        <div class="nav-quick-tag">Study Smart... Grow Bright...</div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag">🎓 Admissions Open • 2 Day Free Demo Class Available</span>
+        <h2>
+          Smart Learning, Bright Future:<br />
+          <span>Online &amp; Home Tuition</span> All in One Place!
+        </h2>
+        <p>
+          At Shikshya Shathi Tuition Service, experienced teachers provide clear, engaging,
+          and exam-focused instruction for Grades 6 to 10 across all core subjects
+          (Maths, Science, English, and Social Study).
+        </p>
+        <div class="hero-actions">
+          <a href="#enroll" class="btn btn-gold">Book Your 2 Day Free Demo</a>
+          <a
+            href="https://wa.me/9779768006667"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp"
+          >
+            💬 Connect on WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline" onclick="openPromoModal()">
+            🎉 Special 20% Offer
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-stats-card">
+        <h3>
+          <span>Quick Highlights</span>
+          <span class="badge-pill">Grade 6 – 10</span>
+        </h3>
+        <div class="stat-list">
+          <div class="stat-item">
+            <strong>Tuition Modes</strong>
+            <span>Online &amp; Home Tuition</span>
+          </div>
+          <div class="stat-item">
+            <strong>Daily Class Time</strong>
+            <span>5:30 – 9:15 PM (Sun – Fri)</span>
+          </div>
+          <div class="stat-item">
+            <strong>Trial &amp; Payment</strong>
+            <span>2 Day Free Demo Class &amp; Pay</span>
+          </div>
+          <div class="stat-item">
+            <strong>Contact Phone</strong>
+            <span>9768006667</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 FEATURE CARDS -->
+  <div class="services-wrapper">
+    <section class="section">
+      <div class="section-header">
+        <div class="section-kicker">Our Learning Services</div>
+        <h2 class="section-title">Our Key Educational Services</h2>
+        <p class="section-subtitle">
+          Quality teaching services tailored to each student's needs, available both at home and online.
+        </p>
+      </div>
+
+      <div class="cards-3">
+        <!-- Card 1: Home Tuition -->
+        <article class="service-card" id="home-tuition">
+          <div>
+            <div class="service-icon">🏠</div>
+            <h3>Home Tuition</h3>
+            <p>
+              Personalized guidance at your home by experienced tutors tailored to the student's pace and strengths.
+            </p>
+            <ul class="service-points">
+              <li>1-on-1 personal attention</li>
+              <li>Regular homework &amp; test checking</li>
+              <li>Routine progress updates for parents</li>
+            </ul>
+          </div>
+          <a
+            href="https://sikshashathi-lgtm.github.io/Final/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-link"
+          >
+            Open Home Tuition Page →
+          </a>
+        </article>
+
+        <!-- Card 2: Online Tuition -->
+        <article class="service-card" id="online-tuition">
+          <div>
+            <div class="service-icon">💻</div>
+            <h3>Online Tuition</h3>
+            <p>
+              Join live interactive classes comfortably from home from anywhere across the country.
+            </p>
+            <ul class="service-points">
+              <li>Daily 45-minute focused sessions</li>
+              <li>Maths, Science, English &amp; Social Study</li>
+              <li>Live Q&amp;A and clear concept building</li>
+            </ul>
+          </div>
+          <a href="#routine" class="card-link">
+            View Daily Routine →
+          </a>
+        </article>
+
+        <!-- Card 3: Library -->
+        <article class="service-card" id="library">
+          <div>
+            <div class="service-icon">📚</div>
+            <h3>Digital Library</h3>
+            <p>
+              A comprehensive collection of study notes, formula sheets, and model question papers for Grades 6 to 10.
+            </p>
+            <ul class="service-points">
+              <li>Chapter-wise PDF Notes</li>
+              <li>SEE &amp; School Model Questions</li>
+              <li>Maths &amp; Science Formula Bank</li>
+            </ul>
+          </div>
+          <button class="card-link" onclick="openLibraryModal(event)">
+            Explore Library Resources →
+          </button>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- 2 SPEECH BUBBLES -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-kicker">Expert Faculty</div>
+      <h2 class="section-title">Our Subject Specialist Teachers</h2>
+      <p class="section-subtitle">
+        Structured, consistent, and engaging teaching led by qualified subject specialists.
+      </p>
+    </div>
+
+    <div class="bubbles-grid">
+      <div class="speech-bubble teacher-1">
+        <span class="teacher-badge">Teacher 1: Maths &amp; Science</span>
+        <h3>Strong Foundation in Maths &amp; Science</h3>
+        <p>
+          “We don't teach memorizing formulas—we help students understand core concepts and solve
+          problems confidently. With Maths from Sunday to Tuesday and Science from Wednesday to Friday,
+          consistent practice prepares students for top exam results.”
+        </p>
+      </div>
+
+      <div class="speech-bubble teacher-2">
+        <span class="teacher-badge">Teacher 2: English &amp; Social Study</span>
+        <h3>Excellence in English &amp; Social Study</h3>
+        <p>
+          “We conduct Social Study classes from Sunday to Tuesday and dedicated English Grammar,
+          Writing, and Comprehension classes from Wednesday to Friday. Our primary goal is to build
+          strong answer-writing skills and confidence.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY CLASS ROUTINE SECTION -->
+  <section class="routine-bg" id="routine">
+    <div class="routine-container">
+      <div class="section-header">
+        <div class="section-kicker" style="color: var(--gold-500);">Study Smart... Grow Bright...</div>
+        <h2 class="section-title">DAILY CLASS ROUTINE (GRADE 6 – 10)</h2>
+        <p class="section-subtitle">
+          Click a button below to view the full timetable or highlight the schedule for a specific grade (e.g., Grade 10).
+        </p>
+      </div>
+
+      <div class="routine-controls" id="routineFilters">
+        <button class="filter-btn active" data-class="all">All Grades (6–10)</button>
+        <button class="filter-btn" data-class="6">Grade 6</button>
+        <button class="filter-btn" data-class="7">Grade 7</button>
+        <button class="filter-btn" data-class="8">Grade 8</button>
+        <button class="filter-btn" data-class="9">Grade 9</button>
+        <button class="filter-btn" data-class="10">Grade 10</button>
+      </div>
+
+      <div class="table-scroll">
+        <table class="routine-table" id="routineTable">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+              <th>Fri</th>
+            </tr>
+          </thead>
+          <tbody id="routineBody"></tbody>
+        </table>
+      </div>
+
+      <div class="routine-legend">
+        <span class="legend-pill legend-t1">👩‍🏫 Teacher 1: Maths &amp; Science</span>
+        <span class="legend-pill legend-t2">👨‍🏫 Teacher 2: English &amp; Social Study</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEE STRUCTURE SECTION -->
+  <section class="section" id="fees">
+    <div class="fee-card-box">
+      <div class="fee-top-heading">
+        <div class="pack-tag">ALL SUBJECTS PACKAGE</div>
+        <h2>Fee Structure</h2>
+        <p>For All Core Subjects • 2 Day Free Demo Class &amp; Flexible Payment Options Available</p>
+      </div>
+
+      <div class="fee-table-wrap">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>Grade <span>Class</span></th>
+              <th>1 Month <span>Monthly Plan</span></th>
+              <th>3 Months <span>Quarterly Plan</span></th>
+              <th>Academic Year <span>Full Year Plan</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="class-num">6</span></td>
+              <td>Rs. 3,000</td>
+              <td>Rs. 5,000</td>
+              <td>Rs. 9,000</td>
+            </tr>
+            <tr>
+              <td><span class="class-num">7</span></td>
+              <td>Rs. 3,300</td>
+              <td>Rs. 5,500</td>
+              <td>Rs. 9,500</td>
+            </tr>
+            <tr>
+              <td><span class="class-num">8</span></td>
+              <td>Rs. 4,000</td>
+              <td>Rs. 6,000</td>
+              <td>Rs. 10,000</td>
+            </tr>
+            <tr>
+              <td><span class="class-num">9</span></td>
+              <td>Rs. 4,500</td>
+              <td>Rs. 7,500</td>
+              <td class="opt-split">
+                <strong>Compulsory:</strong> Rs. 11,000<br />
+                <strong>Optional:</strong> Rs. 12,000
+              </td>
+            </tr>
+            <tr>
+              <td><span class="class-num">10</span></td>
+              <td>Rs. 5,500</td>
+              <td>Rs. 9,000</td>
+              <td class="opt-split">
+                <strong>Compulsory:</strong> Rs. 12,000<br />
+                <strong>Optional:</strong> Rs. 13,500
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="fee-notes">
+        <h4>Important Notes:</h4>
+        <ul>
+          <li><strong>Special Offer:</strong> The <strong>first 5 students</strong> get a <strong>20% discount</strong> on online classes!</li>
+          <li>A <strong>2 Day Free Demo Class</strong> is available for all new students; you can proceed to <strong>Pay</strong> once satisfied.</li>
+          <li>All listed fees cover the All-Subjects Package (1 Academic Year = Full Academic Session).</li>
+          <li>In Grades 9 and 10, fees differ for Compulsory and Optional packages.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US, CONTACT INFO & ENROLLMENT SECTION -->
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div class="about-box">
+        <div class="section-kicker" style="text-align:left;">About Us &amp; Contact</div>
+        <h3>Shikshya Shathi Tuition Service</h3>
+        <p>
+          <strong>Shikshya Shathi Tuition Service</strong> is a trusted educational platform dedicated to
+          student success. We deliver quality education for students in Grades 6 to 10 through both
+          <strong>Online Tuition</strong> and <strong>Home Tuition</strong>.
+        </p>
+        <p>
+          A structured daily routine, experienced teachers, a <strong>2 Day Free Demo Class</strong>,
+          and affordable all-subject fee packages are the core pillars of our service.
+        </p>
+
+        <div class="feature-chips">
+          <span>✔ Grade 6 to 10</span>
+          <span>✔ All Subjects Package</span>
+          <span>✔ 2 Day Free Demo Class</span>
+          <span>✔ Regular Tests &amp; Feedback</span>
+        </div>
+
+        <!-- CONTACT INFO CARD -->
+        <div class="contact-info-card">
+          <h4>📞 Contact Info</h4>
+          <a href="tel:9768006667" class="contact-phone-link">
+            📱 Phone No: 9768006667
+          </a>
+          <div class="contact-btn-row">
+            <a href="tel:9768006667" class="btn btn-gold">📞 Call 9768006667</a>
+            <a
+              href="https://wa.me/9779768006667"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+            >
+              💬 Open WhatsApp
+            </a>
+            <a
+              href="https://sikshashathi-lgtm.github.io/Final/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline home-tuition-btn"
+            >
+              🏠 Home Tuition Page
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="enroll-box" id="enroll">
+        <div class="section-kicker" style="text-align:left;">Admission &amp; Payment</div>
+        <h3>Fill Out the Form for Admission or 2 Day Free Demo</h3>
+
+        <form class="form-grid" id="enrollForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="studentName">Student Name</label>
+              <input type="text" id="studentName" name="studentName" placeholder="e.g., Aarav Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">WhatsApp / Phone Number</label>
+              <input type="tel" id="phone" name="whatsappNo" placeholder="98XXXXXXXX" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="tuitionMode">Tuition Mode</label>
+              <select id="tuitionMode" name="tuitionMode">
+                <option value="Online Tuition">Online Tuition (20% Off for First 5!)</option>
+                <option value="Home Tuition">Home Tuition</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="classSelect">Select Grade / Class</label>
+              <select id="classSelect" name="studentClass">
+                <option value="Class 6">Grade 6 (Class 6)</option>
+                <option value="Class 7">Grade 7 (Class 7)</option>
+                <option value="Class 8">Grade 8 (Class 8)</option>
+                <option value="Class 9">Grade 9 (Class 9)</option>
+                <option value="Class 10" selected>Grade 10 (Class 10)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="packageSelect">Select Fee Package</label>
+            <select id="packageSelect" name="feePackage">
+              <option value="1m">1 Month Package</option>
+              <option value="3m">3 Months Package</option>
+              <option value="year_comp">Academic Year (Compulsory Package)</option>
+              <option value="year_opt">Academic Year (Grade 9/10 Optional Package)</option>
+            </select>
+          </div>
+
+          <!-- PAYMENT OPTION: 2 DAY FREE DEMO CLASS & PAY -->
+          <div class="form-group">
+            <label>Payment / Demo Option</label>
+            <div class="payment-pills">
+              <div class="payment-option">
+                <input
+                  type="radio"
+                  id="payDemo"
+                  name="paymentOption"
+                  value="2 Day Free Demo Class"
+                  checked
+                />
+                <label for="payDemo">🎓 2 Day Free Demo Class</label>
+              </div>
+              <div class="payment-option">
+                <input
+                  type="radio"
+                  id="payNow"
+                  name="paymentOption"
+                  value="Pay"
+                />
+                <label for="payNow">💳 Pay</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="fee-preview-banner">
+            <span id="paymentLabelText">2 Day Free Demo Class (Package Fee):</span>
+            <strong id="estimatedFee">Rs. 5,500</strong>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn btn-gold" style="width:100%;">
+            Save &amp; Submit Registration
+          </button>
+        </form>
+
+        <div class="form-success" id="formSuccess"></div>
+        <div class="form-error" id="formError"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/9779768006667"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Open WhatsApp"
+  >
+    💬 WhatsApp
+  </a>
+
+  <!-- PROMOTIONAL POP-UP NOTIFICATION MODAL -->
+  <div class="modal-backdrop" id="promoModal" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+    <div class="modal-card promo-modal-card">
+      <button class="modal-close" onclick="closePromoModal()" aria-label="Close Notification">✕</button>
+      <div class="promo-badge">🎉 Limited-Time Online Tuition Offer</div>
+      <h3 id="promoTitle" style="font-size:1.55rem; color:var(--white); margin-bottom:10px;">
+        Welcome to Shikshya Shathi Online Tuition Platform!
+      </h3>
+      <p style="color:#cbd5e1; font-size:0.95rem;">
+        Experience live, interactive online classes for <strong>Grades 6 to 10</strong> (Maths, Science,
+        English &amp; Social Study) taught by subject experts right from the comfort of your home—plus a
+        <strong>2 Day Free Demo Class</strong>!
+      </p>
+
+      <div class="promo-discount-box">
+        <strong>🔥 20% OFF FOR FIRST 5 STUDENTS!</strong>
+        <span style="font-size:0.9rem; color:#f8fafc;">
+          Enroll today in our online classes and claim an instant <strong>20% discount</strong> on your tuition package.
+        </span>
+      </div>
+
+      <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <a href="#enroll" onclick="claimDiscount()" class="btn btn-gold">
+          Claim 20% Discount &amp; Book Demo
+        </a>
+        <button type="button" onclick="closePromoModal()" class="btn btn-outline">
+          Explore Website
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIBRARY MODAL -->
+  <div class="modal-backdrop" id="libraryModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeLibraryModal()" aria-label="Close">✕</button>
+      <div class="section-kicker" style="text-align:left;">Digital Library</div>
+      <h3 style="color:var(--heading-color); margin-bottom:6px;">Study Resources &amp; Materials</h3>
+      <p style="font-size:0.9rem; color:var(--text-muted);">
+        All enrolled students receive free access to the following study materials:
+      </p>
+      <div class="library-list">
+        <div class="library-item">
+          <div>
+            <strong>📘 Maths Formula &amp; Solution Bank</strong>
+            <div style="font-size:0.82rem; color:var(--text-muted);">Grades 6 to 10 • Chapter-wise</div>
+          </div>
+          <span class="badge-pill" style="background:var(--cyan-100); color:#083344; border-color:#22d3ee;">Included</span>
+        </div>
+        <div class="library-item">
+          <div>
+            <strong>🔬 Science Notes &amp; Diagrams</strong>
+            <div style="font-size:0.82rem; color:var(--text-muted);">Physics, Chemistry, Biology</div>
+          </div>
+          <span class="badge-pill" style="background:var(--cyan-100); color:#083344; border-color:#22d3ee;">Included</span>
+        </div>
+        <div class="library-item">
+          <div>
+            <strong>📝 English Grammar &amp; Essay Guide</strong>
+            <div style="font-size:0.82rem; color:var(--text-muted);">SEE &amp; School Level Formats</div>
+          </div>
+          <span class="badge-pill" style="background:var(--gold-100); color:#78350f; border-color:var(--gold-500);">Included</span>
+        </div>
+        <div class="library-item">
+          <div>
+            <strong>🌍 Social Study Model Questions</strong>
+            <div style="font-size:0.82rem; color:var(--text-muted);">Past Papers &amp; Map Work</div>
+          </div>
+          <span class="badge-pill" style="background:var(--gold-100); color:#78350f; border-color:var(--gold-500);">Included</span>
+        </div>
+      </div>
+      <div style="margin-top:18px; text-align:right;">
+        <a href="#enroll" onclick="closeLibraryModal()" class="btn btn-gold">Join Class to Access</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      <strong>SHIKSHYA SHATHI TUITION SERVICE</strong> — Both Online and Home Tuition
+    </p>
+    <p style="font-size:0.86rem; margin-top:6px; opacity:0.85;">
+      Knowledge, Progress, Bright Future • Grades 6 to 10 (2 Day Free Demo Class &amp; Pay Available)
+    </p>
+    <div class="footer-contact">
+      <span>📞 Phone: <a href="tel:9768006667">9768006667</a></span>
+      <span>•</span>
+      <a
+        href="https://wa.me/9779768006667"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        💬 WhatsApp (9768006667)
+      </a>
+      <span>•</span>
+      <a
+        href="https://sikshashathi-lgtm.github.io/Final/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        🏠 Home Tuition
+      </a>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // =========================================================================
+    // Google Apps Script Web App URL
+    // =========================================================================
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz58ehWsbFQyHnDQeeDpv-qqhDH7p-BOmL18z_qmwkQK6khEY1o5YMP00jCEe0tELDhow/exec";
+
+    // 1. Dark Theme Toggle
+    const themeToggleBtn = document.getElementById("themeToggleBtn");
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.body.classList.add("dark-theme");
+        themeToggleBtn.innerHTML = "☀️ Light Theme";
+      } else {
+        document.body.classList.remove("dark-theme");
+        themeToggleBtn.innerHTML = "🌙 Dark Theme";
+      }
+    }
+
+    const savedTheme = localStorage.getItem("shikshyaTheme");
+    applyTheme(savedTheme === "dark");
+
+    themeToggleBtn.addEventListener("click", () => {
+      const isDark = !document.body.classList.contains("dark-theme");
+      applyTheme(isDark);
+      localStorage.setItem("shikshyaTheme", isDark ? "dark" : "light");
+    });
+
+    // 2. Mobile Menu Toggle
+    const mobileToggle = document.getElementById("mobileToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    mobileToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        if (link.getAttribute("href").startsWith("#")) {
+          navLinks.querySelectorAll("a").forEach((a) => a.classList.remove("active"));
+          link.classList.add("active");
+        }
+      });
+    });
+
+    // 3. Daily Class Routine Data (Corrected Wed 5:30-6:15 & Thu 7:00-7:45)
+    const scheduleData = [
+      {
+        time: "5:30 - 6:15 PM",
+        days: {
+          Sun: [{ subject: "Maths", cls: "6", type: "maths" }, { subject: "Social Study", cls: "7", type: "social" }],
+          Mon: [{ subject: "Maths", cls: "6", type: "maths" }, { subject: "Social Study", cls: "7", type: "social" }],
+          Tue: [{ subject: "Maths", cls: "6", type: "maths" }, { subject: "Social Study", cls: "7", type: "social" }],
+          Wed: [{ subject: "Science", cls: "6", type: "science", customLabel: "Science of Grade 6" }, { subject: "English", cls: "7", type: "english" }],
+          Thu: [{ subject: "Science", cls: "6", type: "science" }, { subject: "English", cls: "7", type: "english" }],
+          Fri: [{ subject: "Science", cls: "6", type: "science" }, { subject: "English", cls: "7", type: "english" }]
+        }
+      },
+      {
+        time: "6:15 - 7:00 PM",
+        days: {
+          Sun: [{ subject: "Maths", cls: "7", type: "maths" }, { subject: "Social Study", cls: "6", type: "social" }],
+          Mon: [{ subject: "Maths", cls: "7", type: "maths" }, { subject: "Social Study", cls: "6", type: "social" }],
+          Tue: [{ subject: "Maths", cls: "7", type: "maths" }, { subject: "Social Study", cls: "6", type: "social" }],
+          Wed: [{ subject: "Science", cls: "7", type: "science" }, { subject: "English", cls: "6", type: "english" }],
+          Thu: [{ subject: "Science", cls: "7", type: "science" }, { subject: "English", cls: "6", type: "english" }],
+          Fri: [{ subject: "Science", cls: "7", type: "science" }, { subject: "English", cls: "6", type: "english" }]
+        }
+      },
+      {
+        time: "7:00 - 7:45 PM",
+        days: {
+          Sun: [{ subject: "Maths", cls: "8", type: "maths" }, { subject: "Social Study", cls: "9", type: "social" }],
+          Mon: [{ subject: "Maths", cls: "8", type: "maths" }, { subject: "Social Study", cls: "9", type: "social" }],
+          Tue: [{ subject: "Maths", cls: "8", type: "maths" }, { subject: "Social Study", cls: "9", type: "social" }],
+          Wed: [{ subject: "Science", cls: "8", type: "science" }, { subject: "English", cls: "9", type: "english" }],
+          Thu: [{ subject: "Science", cls: "8", type: "science", customLabel: "Science 8" }, { subject: "English", cls: "9", type: "english" }],
+          Fri: [{ subject: "Science", cls: "8", type: "science" }, { subject: "English", cls: "9", type: "english" }]
+        }
+      },
+      {
+        time: "7:45 - 8:30 PM",
+        days: {
+          Sun: [{ subject: "Maths", cls: "9", type: "maths" }, { subject: "Social Study", cls: "10", type: "social" }],
+          Mon: [{ subject: "Maths", cls: "9", type: "maths" }, { subject: "Social Study", cls: "10", type: "social" }],
+          Tue: [{ subject: "Maths", cls: "9", type: "maths" }, { subject: "Social Study", cls: "10", type: "social" }],
+          Wed: [{ subject: "Science", cls: "9", type: "science" }, { subject: "English", cls: "10", type: "english" }],
+          Thu: [{ subject: "Science", cls: "9", type: "science" }, { subject: "English", cls: "10", type: "english" }],
+          Fri: [{ subject: "Science", cls: "9", type: "science" }, { subject: "English", cls: "10", type: "english" }]
+        }
+      },
+      {
+        time: "8:30 - 9:15 PM",
+        days: {
+          Sun: [{ subject: "Maths", cls: "10", type: "maths" }, { subject: "Social Study", cls: "8", type: "social" }],
+          Mon: [{ subject: "Maths", cls: "10", type: "maths" }, { subject: "Social Study", cls: "8", type: "social" }],
+          Tue: [{ subject: "Maths", cls: "10", type: "maths" }, { subject: "Social Study", cls: "8", type: "social" }],
+          Wed: [{ subject: "Science", cls: "10", type: "science" }, { subject: "English", cls: "8", type: "english" }],
+          Thu: [{ subject: "Science", cls: "10", type: "science" }, { subject: "English", cls: "8", type: "english" }],
+          Fri: [{ subject: "Science", cls: "10", type: "science" }, { subject: "English", cls: "8", type: "english" }]
+        }
+      }
+    ];
+
+    const daysOrder = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri"];
+    const routineBody = document.getElementById("routineBody");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    function renderRoutine(selectedClass = "all") {
+      routineBody.innerHTML = "";
+      scheduleData.forEach((row) => {
+        const tr = document.createElement("tr");
+        const timeTd = document.createElement("td");
+        timeTd.className = "time-cell";
+        timeTd.textContent = row.time;
+        tr.appendChild(timeTd);
+
+        daysOrder.forEach((day) => {
+          const td = document.createElement("td");
+          const stack = document.createElement("div");
+          stack.className = "slot-stack";
+
+          row.days[day].forEach((slot) => {
+            const pill = document.createElement("div");
+            pill.className = `slot-pill slot-${slot.type}`;
+            pill.textContent = slot.customLabel ? slot.customLabel : `${slot.subject} (${slot.cls})`;
+
+            if (selectedClass !== "all") {
+              if (slot.cls === selectedClass) {
+                pill.classList.add("highlighted");
+              } else {
+                pill.classList.add("dimmed");
+              }
+            }
+            stack.appendChild(pill);
+          });
+
+          td.appendChild(stack);
+          tr.appendChild(td);
+        });
+
+        routineBody.appendChild(tr);
+      });
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderRoutine(btn.dataset.class);
+      });
+    });
+
+    renderRoutine("all");
+
+    // 4. Fee Calculator & Payment Preview
+    const feeData = {
+      "Class 6": { "1m": "Rs. 3,000", "3m": "Rs. 5,000", year_comp: "Rs. 9,000", year_opt: "Rs. 9,000 (All Subjects)" },
+      "Class 7": { "1m": "Rs. 3,300", "3m": "Rs. 5,500", year_comp: "Rs. 9,500", year_opt: "Rs. 9,500 (All Subjects)" },
+      "Class 8": { "1m": "Rs. 4,000", "3m": "Rs. 6,000", year_comp: "Rs. 10,000", year_opt: "Rs. 10,000 (All Subjects)" },
+      "Class 9": { "1m": "Rs. 4,500", "3m": "Rs. 7,500", year_comp: "Rs. 11,000 (Compulsory)", year_opt: "Rs. 12,000 (Optional)" },
+      "Class 10": { "1m": "Rs. 5,500", "3m": "Rs. 9,000", year_comp: "Rs. 12,000 (Compulsory)", year_opt: "Rs. 13,500 (Optional)" }
+    };
+
+    const packageLabels = {
+      "1m": "1 Month",
+      "3m": "3 Months",
+      "year_comp": "Academic Year (Compulsory)",
+      "year_opt": "Academic Year (Optional)"
+    };
+
+    const classSelect = document.getElementById("classSelect");
+    const packageSelect = document.getElementById("packageSelect");
+    const estimatedFee = document.getElementById("estimatedFee");
+    const paymentLabelText = document.getElementById("paymentLabelText");
+    const tuitionMode = document.getElementById("tuitionMode");
+    const paymentRadios = document.querySelectorAll('input[name="paymentOption"]');
+
+    function getSelectedPayment() {
+      const checked = document.querySelector('input[name="paymentOption"]:checked');
+      return checked ? checked.value : "2 Day Free Demo Class";
+    }
+
+    function updateFeePreview() {
+      const cls = classSelect.value;
+      const pkg = packageSelect.value;
+      const feeText = feeData[cls][pkg];
+      const payOpt = getSelectedPayment();
+
+      if (payOpt === "2 Day Free Demo Class") {
+        paymentLabelText.textContent = "2 Day Free Demo Class (Fee After Demo):";
+        estimatedFee.textContent = `Free Demo • ${feeText}`;
+      } else {
+        paymentLabelText.textContent = "Pay (Estimated Package Fee):";
+        estimatedFee.textContent = feeText;
+      }
+    }
+
+    classSelect.addEventListener("change", updateFeePreview);
+    packageSelect.addEventListener("change", updateFeePreview);
+    paymentRadios.forEach((radio) => radio.addEventListener("change", updateFeePreview));
+    updateFeePreview();
+
+    // 5. Form Submit to Google Apps Script Web App (doPost)
+    const enrollForm = document.getElementById("enrollForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const formSuccess = document.getElementById("formSuccess");
+    const formError = document.getElementById("formError");
+
+    enrollForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      formSuccess.style.display = "none";
+      formError.style.display = "none";
+
+      const studentName = document.getElementById("studentName").value.trim();
+      const whatsappNo = document.getElementById("phone").value.trim();
+      const mode = tuitionMode.value;
+      const studentClass = classSelect.value;
+      const pkgKey = packageSelect.value;
+      const feeText = feeData[studentClass][pkgKey];
+      const feePackage = `${packageLabels[pkgKey]} (${feeText})`;
+      const paymentOption = getSelectedPayment();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Saving... Please wait";
+
+      const formData = new URLSearchParams();
+      formData.append("studentName", studentName);
+      formData.append("whatsappNo", whatsappNo);
+      formData.append("tuitionMode", mode);
+      formData.append("studentClass", studentClass);
+      formData.append("feePackage", feePackage);
+      formData.append("paymentOption", paymentOption);
+
+      try {
+        const response = await fetch(SCRIPT_URL, {
+          method: "POST",
+          body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.status === "success") {
+          formSuccess.style.display = "block";
+          formSuccess.innerHTML = `Thank you <strong>${studentName}</strong>! Your registration for <strong>${studentClass} (${mode})</strong> - <strong>${paymentOption}</strong> has been successfully saved.`;
+          enrollForm.reset();
+          updateFeePreview();
+        } else {
+          throw new Error(result.message || "Could not save to Google Sheet.");
+        }
+      } catch (err) {
+        if (window.location.protocol === "file:") {
+          try {
+            await fetch(SCRIPT_URL, {
+              method: "POST",
+              mode: "no-cors",
+              body: formData
+            });
+            formSuccess.style.display = "block";
+            formSuccess.innerHTML = `Thank you <strong>${studentName}</strong>! Your registration for <strong>${studentClass} (${mode})</strong> - <strong>${paymentOption}</strong> has been submitted.`;
+            enrollForm.reset();
+            updateFeePreview();
+          } catch (fallbackErr) {
+            formError.style.display = "block";
+            formError.textContent = "Error saving data: " + fallbackErr.message;
+          }
+        } else {
+          formError.style.display = "block";
+          formError.textContent = "Could not save data (" + err.message + "). Please check if your Apps Script Web App is deployed with 'Anyone' access.";
+        }
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Save & Submit Registration";
+      }
+    });
+
+    // 6. Promotional Pop-Up Notification Controls
+    const promoModal = document.getElementById("promoModal");
+
+    function openPromoModal() {
+      promoModal.classList.add("open");
+    }
+
+    function closePromoModal() {
+      promoModal.classList.remove("open");
+    }
+
+    function claimDiscount() {
+      tuitionMode.value = "Online Tuition";
+      closePromoModal();
+    }
+
+    promoModal.addEventListener("click", (e) => {
+      if (e.target === promoModal) closePromoModal();
+    });
+
+    // Automatically show pop-up notification shortly after page loads
+    window.addEventListener("DOMContentLoaded", () => {
+      setTimeout(() => {
+        openPromoModal();
+      }, 600);
+    });
+
+    // 7. Library Modal Controls
+    const libraryModal = document.getElementById("libraryModal");
+
+    function openLibraryModal(e) {
+      if (e) e.preventDefault();
+      libraryModal.classList.add("open");
+    }
+
+    function closeLibraryModal() {
+      libraryModal.classList.remove("open");
+    }
+
+    libraryModal.addEventListener("click", (e) => {
+      if (e.target === libraryModal) closeLibraryModal();
+    });
+  </script>
+</body>
+</html>
